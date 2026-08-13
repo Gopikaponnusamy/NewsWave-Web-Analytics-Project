@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NewsWave — Digital News</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================= MATOMO TRACKING ================= -->
+    <script>
+        var _paq = window._paq = window._paq || [];
+
+        _paq.push(['trackPageView']);
+        _paq.push(['enableLinkTracking']);
+
+        (function() {
+            var u = "//localhost/matomo/";
+
+            _paq.push(['setTrackerUrl', u + 'matomo.php']);
+            _paq.push(['setSiteId', '1']);
+
+            var d = document,
+                g = d.createElement('script'),
+                s = d.getElementsByTagName('script')[0];
+
+            g.async = true;
+            g.src = u + 'matomo.js';
+
+            s.parentNode.insertBefore(g, s);
+        })();
+
+        function trackEvent(category, action, name) {
+            _paq.push(['trackEvent', category, action, name]);
+        }
+    </script>
+    <!-- ================= END MATOMO TRACKING ================= -->
+
+</head>
+
+<body>
+
+    <!-- ================= TOP BAR ================= -->
+    <div class="top">
+        <div class="wrap">
+            <span>THURSDAY · AUGUST 13, 2026</span>
+            <span>Independent Digital Journalism</span>
+        </div>
+    </div>
+
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+
+        <div class="wrap head">
+
+            <!-- Logo -->
+            <a href="index.html"
+               class="logo"
+               onclick="trackEvent('Navigation', 'Click', 'Home Logo');">
+
+                <span class="mark">NW</span>
+                News<em>Wave</em>
+
+            </a>
+
+
+            <!-- Navigation -->
+            <nav class="nav">
+
+                <a href="index.html"
+                   class="active"
+                   onclick="trackEvent('Navigation', 'Click', 'Home');">
+                    Home
+                </a>
+
+                <a href="technology.html"
+                   onclick="trackEvent('Navigation', 'Click', 'Technology');">
+                    Technology
+                </a>
+
+                <a href="sports.html"
+                   onclick="trackEvent('Navigation', 'Click', 'Sports');">
+                    Sports
+                </a>
+
+                <a href="lifestyle.html"
+                   onclick="trackEvent('Navigation', 'Click', 'Lifestyle');">
+                    Lifestyle
+                </a>
+
+            </nav>
+
+
+            <!-- Search -->
+            <input
+                type="text"
+                class="search"
+                placeholder="Search news..."
+                aria-label="Search news"
+            >
+
+
+            <!-- Subscribe -->
+            <a href="subscribe.html"
+               class="sub"
+               onclick="trackEvent('Engagement', 'Click', 'Subscribe');">
+
+                Subscribe
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= BREAKING NEWS ================= -->
+    <div class="ticker">
+
+        <div class="wrap">
+
+            <span class="breaking">
+                BREAKING
+            </span>
+
+            <span>
+                NewsWave brings you today's biggest stories
+                across technology, sports and lifestyle.
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main>
+
+
+        <!-- ================= HERO SECTION ================= -->
+        <section class="hero">
+
+            <div class="wrap hero-grid">
+
+
+                <!-- MAIN HERO STORY -->
+                <article class="hero-main">
+
+                    <span class="kicker">
+                        EDITOR'S PICK · TECHNOLOGY
+                    </span>
+
+                    <h1>
+                        Artificial Intelligence Is Changing
+                        How We Live and Work
+                    </h1>
+
+                    <p>
+                        From intelligent assistants to smarter
+                        businesses, artificial intelligence is
+                        rapidly becoming part of everyday life.
+                    </p>
+
+                    <a href="article1.html"
+                       class="read"
+                       onclick="trackEvent('Article', 'Click', 'Article 1');">
+
+                        Read full story →
+
+                    </a>
+
+                </article>
+
+
+                <!-- SIDE STORIES -->
+                <div class="side">
+
+
+                    <!-- SPORTS -->
+                    <article class="side-card tech">
+
+                        <span class="kicker">
+                            SPORTS
+                        </span>
+
+                        <h2>
+                            India's Sports Stars Shine
+                            on the Global Stage
+                        </h2>
+
+                        <a href="article2.html"
+                           class="read"
+                           onclick="trackEvent('Article', 'Click', 'Article 2');">
+
+                            Read story →
+
+                        </a>
+
+                    </article>
+
+
+                    <!-- LIFESTYLE -->
+                    <article class="side-card life">
+
+                        <span class="kicker">
+                            LIFESTYLE
+                        </span>
+
+                        <h2>
+                            Healthy Lifestyle Trends
+                            People Are Embracing
+                        </h2>
+
+                        <a href="article3.html"
+                           class="read"
+                           onclick="trackEvent('Article', 'Click', 'Article 3');">
+
+                            Read story →
+
+                        </a>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= TOP STORIES ================= -->
+        <section class="section">
+
+            <div class="wrap">
+
+                <div class="section-title">
+
+                    <div>
+
+                        <span class="eyebrow">
+                            TOP STORIES
+                        </span>
+
+                        <h2>
+                            Latest from NewsWave
+                        </h2>
+
+                    </div>
+
+                    <a href="#"
+                       class="view"
+                       onclick="trackEvent('Navigation', 'Click', 'View All');">
+
+                        View all →
+
+                    </a>
+
+                </div>
+
+
+
+                <div class="cards">
+
+
+                    <!-- TECHNOLOGY CARD -->
+                    <article class="card">
+
+                        <div class="visual v-tech">
+                            AI
+                        </div>
+
+                        <div class="body">
+
+                            <span class="tag">
+                                Technology
+                            </span>
+
+                            <h3>
+                                AI Technology Changing
+                                the Future
+                            </h3>
+
+                            <p>
+                                How intelligent systems are
+                                transforming education, business
+                                and everyday life.
+                            </p>
+
+                            <a href="article1.html"
+                               onclick="trackEvent('Article', 'Click', 'Article 1');">
+
+                                Continue reading →
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- SPORTS CARD -->
+                    <article class="card">
+
+                        <div class="visual v-sport">
+                            SPORT
+                        </div>
+
+                        <div class="body">
+
+                            <span class="tag">
+                                Sports
+                            </span>
+
+                            <h3>
+                                India's Sports Stars Shine
+                            </h3>
+
+                            <p>
+                                Young athletes are making their
+                                mark with exciting performances
+                                worldwide.
+                            </p>
+
+                            <a href="article2.html"
+                               onclick="trackEvent('Article', 'Click', 'Article 2');">
+
+                                Continue reading →
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- LIFESTYLE CARD -->
+                    <article class="card">
+
+                        <div class="visual v-life">
+                            LIFE
+                        </div>
+
+                        <div class="body">
+
+                            <span class="tag">
+                                Lifestyle
+                            </span>
+
+                            <h3>
+                                Healthy Lifestyle Trends
+                                in 2026
+                            </h3>
+
+                            <p>
+                                Simple habits people are adopting
+                                for healthier and more balanced
+                                lives.
+                            </p>
+
+                            <a href="article3.html"
+                               onclick="trackEvent('Article', 'Click', 'Article 3');">
+
+                                Continue reading →
+
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= NEWSLETTER / CONVERSION SECTION ================= -->
+        <section class="section">
+
+            <div class="wrap feature">
+
+                <div>
+
+                    <span class="eyebrow">
+                        THE DAILY WAVE
+                    </span>
+
+                    <h2>
+                        Your morning briefing,
+                        without the noise.
+                    </h2>
+
+                    <p>
+                        Get a concise selection of the stories
+                        worth knowing about, delivered directly
+                        to your inbox.
+                    </p>
+
+
+                    <!-- NEWSLETTER FORM -->
+                    <form
+                        action="thankyou.html"
+                        method="GET"
+                        onsubmit="trackNewsletterSignup();"
+                    >
+
+                        <label
+                            for="newsletter-email"
+                            style="
+                                display:block;
+                                margin:12px 0 6px;
+                                font-weight:600;
+                            "
+                        >
+                            Enter your email to subscribe
+                        </label>
+
+
+                        <input
+                            id="newsletter-email"
+                            name="email"
+                            type="email"
+                            placeholder="you@example.com"
+                            required
+                            style="
+                                padding:12px;
+                                width:100%;
+                                max-width:360px;
+                                border:1px solid #ccc;
+                                border-radius:6px;
+                                margin-bottom:10px;
+                            "
+                        >
+
+
+                        <button
+                            type="submit"
+                            class="btn"
+                        >
+                            Join the newsletter →
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+                <div class="feature-art">
+                    NEWS
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+
+        <div class="wrap foot">
+
+
+            <!-- ABOUT -->
+            <div>
+
+                <a
+                    class="logo"
+                    style="color:#fff"
+                    href="index.html"
+                    onclick="trackEvent('Navigation', 'Click', 'Footer Home');"
+                >
+
+                    <span class="mark">NW</span>
+                    News<em>Wave</em>
+
+                </a>
+
+                <p>
+                    Independent digital news for
+                    curious readers.
+                </p>
+
+            </div>
+
+
+
+            <!-- SECTIONS -->
+            <div>
+
+                <h4>
+                    Sections
+                </h4>
+
+                <a
+                    href="technology.html"
+                    onclick="trackEvent('Footer Navigation', 'Click', 'Technology');"
+                >
+                    Technology
+                </a>
+
+                <a
+                    href="sports.html"
+                    onclick="trackEvent('Footer Navigation', 'Click', 'Sports');"
+                >
+                    Sports
+                </a>
+
+                <a
+                    href="lifestyle.html"
+                    onclick="trackEvent('Footer Navigation', 'Click', 'Lifestyle');"
+                >
+                    Lifestyle
+                </a>
+
+            </div>
+
+
+
+            <!-- CONNECT -->
+            <div>
+
+                <h4>
+                    Connect
+                </h4>
+
+                <a
+                    href="subscribe.html"
+                    onclick="trackEvent('Engagement', 'Click', 'Newsletter');"
+                >
+                    Newsletter
+                </a>
+
+                <a
+                    href="#"
+                    onclick="trackEvent('Footer Navigation', 'Click', 'About');"
+                >
+                    About NewsWave
+                </a>
+
+                <a
+                    href="#"
+                    onclick="trackEvent('Footer Navigation', 'Click', 'Contact');"
+                >
+                    Contact
+                </a>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="wrap copyright">
+
+            © 2026 NewsWave Media.
+            All rights reserved.
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- ================= NEWSLETTER TRACKING ================= -->
+    <script>
+
+        function trackNewsletterSignup() {
+
+            if (typeof _paq !== 'undefined') {
+
+                _paq.push([
+                    'trackEvent',
+                    'Conversion',
+                    'Newsletter Signup',
+                    'Daily Wave Newsletter'
+                ]);
+
+            }
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>
